@@ -138,7 +138,7 @@
       "> <C>100%</> reduced speed penalties and aux drain from all sources",
       "> <C>50%</> increased dexterity. wind-up speed and accuracy",
       "> Snare immunity",
-      "<B>> <C>100%</> increased direct damage recieved</>"
+      "<B>> <C>100%</> increased direct damage recieved and reduced effectiveness of damage reduction</>"
     ],
     "enhancement": "None",
     "enh_tooltip": []

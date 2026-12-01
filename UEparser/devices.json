@@ -119,13 +119,14 @@
     "name": "Spike",
     "type": "Neuro-link",
     "tooltip": [
-      "> Applies <C>4 s</> Disable and Snare to up to <C>6</> visible or detected enemies, executes if target below <C>25%</> vitals",
-      "> Destroys visible or detected devices",
-      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>"
+      "> Applies <C>4 s</> Disable to linked enemies, executes if target below <C>25%</> vitals",
+      "> Destroys visible or detected enemy devices",
+      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>",
+      "<B>> Requires enemy head connected to Nano-wire</>"
     ],
     "experimental": "false",
     "stats": {
-      "cooldown": 60.0,
+      "cooldown": 30.0,
       "duration": 0.0,
       "action": "Activate",
       "activation": "None",
@@ -147,12 +148,13 @@
     "name": "Combust",
     "type": "Neuro-link",
     "tooltip": [
-      "> Deals <C>25</> Burn damage and Burn+ to up to <C>6</> visible or detected enemies, damage increased by <C>25%</> per addtional enemy",
-      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>"
+      "> Deals <C>25</> Burn damage and Burn+ to linked enemies",
+      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>",
+      "<B>> Requires enemy head connected to Nano-wire</>"
     ],
     "experimental": "false",
     "stats": {
-      "cooldown": 60.0,
+      "cooldown": 30.0,
       "duration": 0.0,
       "action": "Activate",
       "activation": "None",
@@ -174,13 +176,14 @@
     "name": "Parasite",
     "type": "Neuro-link",
     "tooltip": [
-      "> Deals <C>5</> vitals damage every <C>0.5 s</> for <C>2.5 s</> to up to <C>6</> visible or detected enemies",
+      "> Deals <C>5</> vitals damage every <C>0.5 s</> for <C>2.5 s</> to linked enemies",
       "> <C>200%</> of damage dealt restored to allies vitals and max vitals",
-      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>"
+      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>",
+      "<B>> Requires enemy head connected to Nano-wire</>"
     ],
     "experimental": "false",
     "stats": {
-      "cooldown": 60.0,
+      "cooldown": 30.0,
       "duration": 0.0,
       "action": "Activate",
       "activation": "None",
@@ -202,12 +205,13 @@
     "name": "Glitch",
     "type": "Neuro-link",
     "tooltip": [
-      "> Deals <C>5</> vital damage, <C>6 s</> Desync to visible and up to <C>6</> detected enemies, damage increased by <C>5</> per additional enemy, applies Desync+ to enemies with Core active",
-      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>"
+      "> Deals <C>5</> vital damage, <C>6 s</> Desync to linked enemies, damage increased by <C>5</> per additional enemy",
+      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>",
+      "<B>> Requires enemy head connected to Nano-wire</>"
     ],
     "experimental": "false",
     "stats": {
-      "cooldown": 60.0,
+      "cooldown": 30.0,
       "duration": 0.0,
       "action": "Activate",
       "activation": "None",
@@ -229,12 +233,13 @@
     "name": "Pathogen",
     "type": "Neuro-link",
     "tooltip": [
-      "> Applies <C>1/s</> Bleed and <C>2 s</> Corrode to up to <C>6</> visible or detected enemies, bypasses and clears Bleed immunity, applies Bleed+ if target is Bleeding and Corrode+ if target is Corroding",
-      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>"
+      "> Applies <C>1/s</> Bleed and <C>2 s</> Corrode to linked enemies, bypasses and clears Bleed immunity, applies Bleed+ if target is Bleeding and Corrode+ if target is Corroding",
+      "<B>> Unable to use Neuro-Link devices for</> <C>2 s</> <B>on successful Neuro-Link</>",
+      "<B>> Requires enemy head connected to Nano-wire</>"
     ],
     "experimental": "false",
     "stats": {
-      "cooldown": 60.0,
+      "cooldown": 30.0,
       "duration": 0.0,
       "action": "Activate",
       "activation": "None",
@@ -405,7 +410,7 @@
       "> Duration refreshed on unobstructed enemy kill",
       "> Maximum Efficiency: <C>25</> vitals restored on deactivation per unobstructed enemy killed",
       "<B>> Death on deactivate if no unobstructed enemies are killed while active</>",
-      "<G>*Overkill:</> Melee attacks and body impacts bypass defense, <C>100%</> reduced speed penalties and aux drain from all sources, <C>50%</> increased dexterity, backup weapon windup speed and firearm accuracy. <C>100%</> <B>increased direct damage received while active</>"
+      "<G>*Overkill:</> <C>100%</> defense bypass with melee damage, <C>100%</> reduced speed penalties and aux drain from all sources, <C>50%</> increased dexterity and firearm accuracy. <C>100%</> <B>increased direct damage received,</> <C>100%</> <B>reduced effectiveness of damage reductions</>"
     ],
     "experimental": "false",
     "stats": {

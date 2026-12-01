@@ -55,7 +55,7 @@
       "> <C>100%</> reduced scan and tag cooldown on ally killing tagged enemy",
       "> <C>5 s</> increased scan duration",
       "> Additional tag charge, detected enemies can be tagged",
-      "<B>> </><C>1</> <B> reduced Shell detections</>",
+      "<B>> </><C>1</> <B> reduced max Shell detections</>",
       "<B>> Can be Disabled</>"
     ],
     "foundations": {
@@ -189,7 +189,7 @@
       "> Enemies within <C>30 m</> are detected while enemy head attached to Nano-wire",
       "> Devices and explosives of visible or detected enemies are detected to allies",
       "<B>> </><C>5 s</> <B>reduced scan duration</>",
-      "<B>> </><C>1</> <B>reduced Shell detections</>",
+      "<B>> </><C>1</> <B>reduced max Shell detections</>",
       "<B>> Can be Disabled</>"
     ],
     "foundations": {
@@ -339,7 +339,7 @@
       "> Enemies that tag you are tagged",
       "> Unobstructed enemies within <C>25 m</> of your decapitated head are detected to allies",
       "> Visible disguised enemies within <C>15 m</> are revealed",
-      "<B>> </><C>1</> <B> reduced Neuro-Link target limit</>",
+      "<B>> </><C>1</> <B> reduced max Shell detections</>",
       "<B>> Can be Disabled</>"
     ],
     "foundations": {
@@ -382,7 +382,7 @@
     "tooltip": [
       "> Aiming, quick melee or charging backup weapon after recent climb activates <G>Overkill</>, <C>5 s</> cooldown",
       "> Deactivates after <C>2 s</> if no longer falling",
-      "<G>*Overkill:</> Melee attacks and body impacts bypass defense, <C>100%</> reduced speed penalties and aux drain from all sources, <C>50%</> increased dexterity, backup weapon windup speed and firearm accuracy. <C>100%</> <B>increased direct damage received while active</>"
+      "<G>*Overkill:</> <C>100%</> defense bypass with melee damage, <C>100%</> reduced speed penalties and aux drain from all sources, <C>50%</> increased dexterity and firearm accuracy. <C>100%</> <B>increased direct damage received,</> <C>100%</> <B>reduced effectiveness of damage reductions</>"
     ],
     "foundations": {
       "type": "body",
@@ -608,12 +608,13 @@
   {
     "name": "Hot Swap",
     "tooltip": [
-      "> Hot mag: Cycle through available ammo types with fire or aim while holding reload, gain <C>50%</> reduced spread and improved ammo for equipped weapon on changing ammo type, <C>10 s</> cooldown on drop, reload or activating on another weapon",
+      "> Can switch to any available ammo type while holding reload, <C>50%</> increased reload speed on switch",
+      "> Hot mag: Ammo is enhanced on switch, <C>20 s</> cooldown",
       "> <C>100%</> reduced reload movement speed penalty, unaffected by Core slowing effects while reloading",
-      "> All equipped or picked-up weapons gain the External Mag mod with no slot cost, if compatible",
+      "> All compatible equipped or picked up weapons gain the External Mag mod with no slot cost",
       "<B>> </><C>25%</> <B>increased recoil while Hot mag active</>",
-      "<B>> Cycling ammo empties current magazine into reserve</>",
-      "<B>> Can only be active on a single weapon</>"
+      "<B>></> <C>50%</> <B>reduced ammo regeneration</>",
+      "<B>> Standard ammo no longer increases reserve ammo</>"
     ],
     "foundations": {
       "type": "hardware",
@@ -752,7 +753,7 @@
       "<B>> </><C>50%</> <B>increased spread and spread gain while scanning</>",
       "<B>> </><C>50%</> <B>increased scan cooldown</>",
       "<B>> </><C>100-0%</> <B>reduced scan detection range, scaling with speed from</> <C>0-8 m/s</>",
-      "<B>> </><C>1</> <B> reduced Shell detections</>",
+      "<B>> </><C>1</> <B> reduced max Shell detections</>",
       "<B>> </><C>5 s</> <B>reduced scan duration</>",
       "<B>> Can be Disabled</>"
     ],
@@ -779,7 +780,7 @@
   {
     "name": "Neuro-Hacker",
     "tooltip": [
-      "> Can equip Neuro-Link devices",
+      "> Neuro-Link can target detected enemies",
       "<B>> Can only equip Neuro-Link devices</>",
       "<B>> </><C>50%</> <B>reduced radar detection range</>"
     ],
@@ -906,7 +907,7 @@
       "> Gain <G>Overkill</> while Core active",
       "> <C>25%</> of damage received from enemies within the last <C>10 s</>, up to <C>50</>, restored to vitals and max vitals on Core activation",
       "> <C>10%</> of damage received from enemies converted to Core charge",
-      "<G>*Overkill:</> Melee attacks and body impacts bypass defense, <C>100%</> reduced speed penalties and aux drain from all sources, <C>50%</> increased dexterity, backup weapon windup speed and firearm accuracy. <C>100%</> <B>increased direct damage received while active</>"
+      "<G>*Overkill:</> <C>100%</> defense bypass with melee damage, <C>100%</> reduced speed penalties and aux drain from all sources, <C>50%</> increased dexterity and firearm accuracy. <C>100%</> <B>increased direct damage received,</> <C>100%</> <B>reduced effectiveness of damage reductions</>"
     ],
     "foundations": {
       "type": "body",
@@ -1118,8 +1119,8 @@
     "name": "Subversion Neuro-Mesh",
     "tooltip": [
       "> AOE neural disruption, <C>15 m</> range, replaces scan",
-      "> Deal <C>3 /s</> vital damage, per enemy, to unobstructed enemies in range while active, up to <C>15 /s</>",
-      "> Applies Desync+ to unobstructed enemies in range",
+      "> Deal <C>3 /s</> vital damage, per enemy, to unobstructed enemies in range while active, up to <C>15 /s</>, increased by <C>100%</> while Nano-wire connected to enemy head",
+      "> Applies Desync+ to unobstructed enemies in range while Nano-wire connected to enemy head",
       "> Desync and Neuro-Link device immunity to unobstructed allies in range",
       "<B>></> <C>100%</> <B>reduced Core generation and defense restored from all sources while active</>",
       "<B>> Disables detections and radar while active</>",
@@ -1137,7 +1138,7 @@
       "> Applies <C>4 s</> Corrode to all unobstructed enemies within <C>25 m</> of an enemy killed with Corrode active",
       "> Create a trail of Tox clouds while Corroding",
       "> Snare immunity while Corroding",
-      "<B>></> <C>50%</> <B>increased Corrode duration received</>",
+      "<B>></> <C>100%</> <B>increased Corrode duration received</>",
       "<B>> All sources of Corrode received apply Corrode+</>"
     ],
     "foundations": {
