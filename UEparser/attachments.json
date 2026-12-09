@@ -518,9 +518,7 @@
     "technician": "false",
     "compatibility": [
       "Major",
-      "Deckard",
       "Geist",
-      "Cerberus",
       "Master-Key",
       "Icarus",
       "Custodian",
@@ -1166,7 +1164,8 @@
     "tooltip": [
       "> <C>15%</> reduced aim time",
       "> <C>50%</> reduced weapon speed penalty",
-      "<B>></> <C>25%</> <B>increased recoil and spread gain</>"
+      "<B>></> <C>15%</> <B>increased recoil and spread gain</>",
+      "<B>></> <C>15%</> <B>reduced far damage</>"
     ],
     "technician": "false",
     "compatibility": [

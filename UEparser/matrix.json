@@ -28,7 +28,7 @@
     },
     "icon": {
       "name": "UI_M_Shell",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Shell.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Shell"
     },
     "position": {
       "x": 0.0,
@@ -66,7 +66,7 @@
     },
     "icon": {
       "name": "UI_M_Shell",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Shell.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Shell"
     },
     "position": {
       "x": 0.0,
@@ -105,7 +105,7 @@
     },
     "icon": {
       "name": "UI_M_Shell",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Shell.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Shell"
     },
     "position": {
       "x": 0.0,
@@ -145,7 +145,7 @@
     },
     "icon": {
       "name": "UI_M_Shell",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Shell.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Shell"
     },
     "position": {
       "x": 0.0,
@@ -183,7 +183,7 @@
     },
     "icon": {
       "name": "UI_M_Shell",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Shell.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Shell"
     },
     "position": {
       "x": 0.0,
@@ -207,7 +207,7 @@
     },
     "icon": {
       "name": "UI_M_Fist",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Fist.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Fist"
     },
     "position": {
       "x": 0.0,
@@ -233,7 +233,7 @@
     },
     "icon": {
       "name": "UI_M_Backup",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Backup.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Backup"
     },
     "position": {
       "x": 0.0,
@@ -259,7 +259,7 @@
     },
     "icon": {
       "name": "UI_M_Backup",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Backup.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Backup"
     },
     "position": {
       "x": 0.0,
@@ -285,7 +285,7 @@
     },
     "icon": {
       "name": "UI_M_Fist",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Fist.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Fist"
     },
     "position": {
       "x": 0.0,
@@ -306,7 +306,7 @@
     },
     "icon": {
       "name": "UI_M_Gun",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun"
     },
     "position": {
       "x": 0.0,
@@ -327,7 +327,7 @@
     },
     "icon": {
       "name": "UI_M_Gun",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun"
     },
     "position": {
       "x": 0.0,
@@ -348,7 +348,7 @@
     },
     "icon": {
       "name": "UI_M_Gun",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun"
     },
     "position": {
       "x": 0.0,
@@ -369,7 +369,7 @@
     },
     "icon": {
       "name": "UI_M_Gun",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun"
     },
     "position": {
       "x": 0.0,
@@ -390,7 +390,7 @@
     },
     "icon": {
       "name": "UI_M_Gun",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun"
     },
     "position": {
       "x": 0.0,
@@ -411,7 +411,7 @@
     },
     "icon": {
       "name": "UI_M_Gun",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun"
     },
     "position": {
       "x": 0.0,
@@ -432,7 +432,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -453,7 +453,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -474,7 +474,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -495,7 +495,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -518,7 +518,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -541,7 +541,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -564,7 +564,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -590,7 +590,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -613,7 +613,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -634,7 +634,7 @@
     },
     "icon": {
       "name": "UI_M_Gun2",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gun2.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gun2"
     },
     "position": {
       "x": 0.0,
@@ -663,7 +663,7 @@
     },
     "icon": {
       "name": "UI_M_HeavWeap",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap"
     },
     "position": {
       "x": 0.0,
@@ -694,7 +694,7 @@
     },
     "icon": {
       "name": "UI_M_HeavWeap",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap"
     },
     "position": {
       "x": 0.0,
@@ -715,7 +715,7 @@
     },
     "icon": {
       "name": "UI_M_HeavWeap",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap"
     },
     "position": {
       "x": 0.0,
@@ -736,7 +736,7 @@
     },
     "icon": {
       "name": "UI_M_HeavWeap",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap"
     },
     "position": {
       "x": 0.0,
@@ -764,7 +764,7 @@
     },
     "icon": {
       "name": "UI_M_Acro",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Acro.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Acro"
     },
     "position": {
       "x": 0.0,
@@ -794,7 +794,7 @@
     },
     "icon": {
       "name": "UI_M_Addict",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Addict.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Addict"
     },
     "position": {
       "x": 0.0,
@@ -821,7 +821,7 @@
     },
     "icon": {
       "name": "UI_M_AdrenRush",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_AdrenRush.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_AdrenRush"
     },
     "position": {
       "x": 0.0,
@@ -849,7 +849,7 @@
     },
     "icon": {
       "name": "UI_M_AdvRecon",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_AdvRecon.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_AdvRecon"
     },
     "position": {
       "x": 0.0,
@@ -880,7 +880,7 @@
     },
     "icon": {
       "name": "UI_M_Akimbo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Akimbo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Akimbo"
     },
     "position": {
       "x": 0.0,
@@ -909,7 +909,7 @@
     },
     "icon": {
       "name": "UI_M_Armadillo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Armadillo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Armadillo"
     },
     "position": {
       "x": 0.0,
@@ -937,7 +937,7 @@
     },
     "icon": {
       "name": "UI_M_AugArms",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_AugArms.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_AugArms"
     },
     "position": {
       "x": 0.0,
@@ -966,7 +966,7 @@
     },
     "icon": {
       "name": "UI_M_AugLegs",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_AugLegs.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_AugLegs"
     },
     "position": {
       "x": 0.0,
@@ -996,7 +996,7 @@
     },
     "icon": {
       "name": "UI_M_AdvNano",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_AdvNano.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_AdvNano"
     },
     "position": {
       "x": 0.0,
@@ -1023,7 +1023,7 @@
     },
     "icon": {
       "name": "UI_M_AutoDoc",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_AutoDoc.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_AutoDoc"
     },
     "position": {
       "x": 0.0,
@@ -1050,7 +1050,7 @@
     },
     "icon": {
       "name": "UI_M_AuxVit",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_AuxVit.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_AuxVit"
     },
     "position": {
       "x": 0.0,
@@ -1079,7 +1079,7 @@
     },
     "icon": {
       "name": "UI_M_Backdoor",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Backdoor.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Backdoor"
     },
     "position": {
       "x": 0.0,
@@ -1104,7 +1104,7 @@
     },
     "icon": {
       "name": "UI_M_BallisticReflex",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_BallisticReflex.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_BallisticReflex"
     },
     "position": {
       "x": 0.0,
@@ -1136,7 +1136,7 @@
     },
     "icon": {
       "name": "UI_M_Bloodsport",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Bloodsport.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Bloodsport"
     },
     "position": {
       "x": 0.0,
@@ -1163,7 +1163,7 @@
     },
     "icon": {
       "name": "UI_M_Caustic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Caustic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Caustic"
     },
     "position": {
       "x": 0.0,
@@ -1176,9 +1176,10 @@
     "type": "perk",
     "id": 60,
     "tooltip": [
-      "> Disable all visible enemies within <C>25 m</> on receiving Disable for <C>50%</> of the duration",
-      "> Disable all visible enemies within <C>25 m</> of enemy on applying Disable for <C>50%</> of the duration",
+      "> Disable closest visible enemy within <C>25 m</> on receiving Disable",
+      "> Disable closest visible enemy within <C>25 m</> of enemy on applying Disable",
       "> Deal <C>10</> shock damage to enemies on applied Disable end or removal",
+      "> Overcharge allies within <C>10 m</> for <C>2 s</> while Overcharged",
       "<B>></> <C>25%</> <B>increased direct damage received while Disabled or Overcharged</>"
     ],
     "prerequisite": null,
@@ -1189,7 +1190,7 @@
     },
     "icon": {
       "name": "UI_M_ChainReact",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_ChainReact.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_ChainReact"
     },
     "position": {
       "x": 0.0,
@@ -1215,7 +1216,7 @@
     },
     "icon": {
       "name": "UI_M_ChemWar",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_ChemWar.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_ChemWar"
     },
     "position": {
       "x": 0.0,
@@ -1242,7 +1243,7 @@
     },
     "icon": {
       "name": "UI_M_CloseMind",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_CloseMind.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_CloseMind"
     },
     "position": {
       "x": 0.0,
@@ -1268,7 +1269,7 @@
     },
     "icon": {
       "name": "UI_M_CombatCore",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_CombatCore.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_CombatCore"
     },
     "position": {
       "x": 0.0,
@@ -1295,7 +1296,7 @@
     },
     "icon": {
       "name": "UI_M_CoreDecay",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_CoreDecay.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_CoreDecay"
     },
     "position": {
       "x": 0.0,
@@ -1322,7 +1323,7 @@
     },
     "icon": {
       "name": "UI_M_CoreDischarge",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_CoreDischarge.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_CoreDischarge"
     },
     "position": {
       "x": 0.0,
@@ -1347,7 +1348,7 @@
     },
     "icon": {
       "name": "UI_M_CounterBal",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_CounterBal.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_CounterBal"
     },
     "position": {
       "x": 0.0,
@@ -1364,7 +1365,7 @@
       "> Enemies interacting with objectives within <C>30 m</> are detected",
       "> Enemies that tag you are tagged",
       "> Unobstructed enemies within <C>25 m</> of your decapitated head are detected to allies",
-      "> Visible disguised enemies within <C>15 m</> are revealed",
+      "> Visible disguised enemies within <C>25 m</> are revealed",
       "<B>> </><C>1</> <B> reduced max Shell detections</>",
       "<B>> Can be Disabled</>"
     ],
@@ -1376,7 +1377,7 @@
     },
     "icon": {
       "name": "UI_M_CountIntel",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_CountIntel.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_CountIntel"
     },
     "position": {
       "x": 0.0,
@@ -1403,7 +1404,7 @@
     },
     "icon": {
       "name": "UI_M_Covert",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Covert.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Covert"
     },
     "position": {
       "x": 0.0,
@@ -1429,7 +1430,7 @@
     },
     "icon": {
       "name": "UI_M_DamReport",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_DamReport.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_DamReport"
     },
     "position": {
       "x": 0.0,
@@ -1454,7 +1455,7 @@
     },
     "icon": {
       "name": "UI_M_Deaddrop",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Deaddrop.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Deaddrop"
     },
     "position": {
       "x": 0.0,
@@ -1486,7 +1487,7 @@
     },
     "icon": {
       "name": "UI_M_Disengage",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Disengage.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Disengage"
     },
     "position": {
       "x": 0.0,
@@ -1513,7 +1514,7 @@
     },
     "icon": {
       "name": "UI_M_Dispersal",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Dispersal.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Dispersal"
     },
     "position": {
       "x": 0.0,
@@ -1538,7 +1539,7 @@
     },
     "icon": {
       "name": "UI_M_EnhDex",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_EnhDex.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_EnhDex"
     },
     "position": {
       "x": 0.0,
@@ -1566,7 +1567,7 @@
     },
     "icon": {
       "name": "UI_M_EnhFound",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_EnhFound.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_EnhFound"
     },
     "position": {
       "x": 0.0,
@@ -1591,7 +1592,7 @@
     },
     "icon": {
       "name": "UI_M_Experimental",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Experimental.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Experimental"
     },
     "position": {
       "x": 0.0,
@@ -1619,7 +1620,7 @@
     },
     "icon": {
       "name": "UI_M_Exploit",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Exploit.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Exploit"
     },
     "position": {
       "x": 0.0,
@@ -1644,7 +1645,7 @@
     },
     "icon": {
       "name": "UI_M_Failsafe",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Failsafe.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Failsafe"
     },
     "position": {
       "x": 0.0,
@@ -1674,7 +1675,7 @@
     },
     "icon": {
       "name": "UI_M_Gecko",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Gecko.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Gecko"
     },
     "position": {
       "x": 0.0,
@@ -1703,7 +1704,7 @@
     },
     "icon": {
       "name": "UI_M_Hardcase",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Hardcase.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Hardcase"
     },
     "position": {
       "x": 0.0,
@@ -1732,7 +1733,7 @@
     },
     "icon": {
       "name": "UI_M_Hardened",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Hardened.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Hardened"
     },
     "position": {
       "x": 0.0,
@@ -1758,7 +1759,7 @@
     },
     "icon": {
       "name": "UI_M_HeadHunt",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HeadHunt.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HeadHunt"
     },
     "position": {
       "x": 0.0,
@@ -1771,7 +1772,7 @@
     "type": "perk",
     "id": 92,
     "tooltip": [
-      "> Can field deploy at decapitated head location without ally connection",
+      "> Can field deploy at decapitated head location without ally authorisation",
       "> <C>50%</> increased Core gained from head harvesting",
       "> <C>100%</> reduced movement speed penalties while head attached to Nano-wire",
       "> <C>65%</> reduced spread, spread gain and recoil while head attached to Nano-wire",
@@ -1785,7 +1786,7 @@
     },
     "icon": {
       "name": "UI_M_Placeholder",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder"
     },
     "position": {
       "x": 0.0,
@@ -1811,7 +1812,7 @@
     },
     "icon": {
       "name": "UI_M_HeavOrd",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HeavOrd.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HeavOrd"
     },
     "position": {
       "x": 0.0,
@@ -1837,7 +1838,7 @@
     },
     "icon": {
       "name": "UI_M_Placeholder",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder"
     },
     "position": {
       "x": 0.0,
@@ -1866,7 +1867,7 @@
     },
     "icon": {
       "name": "UI_M_Hotswap",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Hotswap.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Hotswap"
     },
     "position": {
       "x": 0.0,
@@ -1894,7 +1895,7 @@
     },
     "icon": {
       "name": "UI_M_HuntOptics",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HuntOptics.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HuntOptics"
     },
     "position": {
       "x": 0.0,
@@ -1921,7 +1922,7 @@
     },
     "icon": {
       "name": "UI_M_InertBuff",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_InertBuff.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_InertBuff"
     },
     "position": {
       "x": 0.0,
@@ -1947,7 +1948,7 @@
     },
     "icon": {
       "name": "UI_M_KinFocus",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_KinFocus.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_KinFocus"
     },
     "position": {
       "x": 0.0,
@@ -1973,7 +1974,7 @@
     },
     "icon": {
       "name": "UI_M_KinInject",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_KinInject.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_KinInject"
     },
     "position": {
       "x": 0.0,
@@ -2000,7 +2001,7 @@
     },
     "icon": {
       "name": "UI_M_LowPro",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_LowPro.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_LowPro"
     },
     "position": {
       "x": 0.0,
@@ -2026,7 +2027,7 @@
     },
     "icon": {
       "name": "UI_M_MaxEff",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_MaxEff.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_MaxEff"
     },
     "position": {
       "x": 0.0,
@@ -2054,7 +2055,7 @@
     },
     "icon": {
       "name": "UI_M_Placeholder",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder"
     },
     "position": {
       "x": 0.0,
@@ -2081,7 +2082,7 @@
     },
     "icon": {
       "name": "UI_M_Placeholder",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder"
     },
     "position": {
       "x": 0.0,
@@ -2115,7 +2116,7 @@
     },
     "icon": {
       "name": "UI_M_NetRun",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_NetRun.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_NetRun"
     },
     "position": {
       "x": 0.0,
@@ -2141,7 +2142,7 @@
     },
     "icon": {
       "name": "UI_M_Necrosis",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Necrosis.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Necrosis"
     },
     "position": {
       "x": 0.0,
@@ -2166,7 +2167,7 @@
     },
     "icon": {
       "name": "UI_M_NeuroHack",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_NeuroHack.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_NeuroHack"
     },
     "position": {
       "x": 0.0,
@@ -2192,7 +2193,7 @@
     },
     "icon": {
       "name": "UI_M_Overclocked",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Overclocked.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Overclocked"
     },
     "position": {
       "x": 0.0,
@@ -2223,7 +2224,7 @@
     },
     "icon": {
       "name": "UI_M_Overseer",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Overseer.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Overseer"
     },
     "position": {
       "x": 0.0,
@@ -2251,7 +2252,7 @@
     },
     "icon": {
       "name": "UI_M_PerpMotion",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_PerpMotion.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_PerpMotion"
     },
     "position": {
       "x": 0.0,
@@ -2277,7 +2278,7 @@
     },
     "icon": {
       "name": "UI_M_PotentStim",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_PotentStim.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_PotentStim"
     },
     "position": {
       "x": 0.0,
@@ -2307,7 +2308,7 @@
     },
     "icon": {
       "name": "UI_M_Prof",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Prof.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Prof"
     },
     "position": {
       "x": 0.0,
@@ -2334,7 +2335,7 @@
     },
     "icon": {
       "name": "UI_M_Puncture",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Puncture.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Puncture"
     },
     "position": {
       "x": 0.0,
@@ -2361,7 +2362,7 @@
     },
     "icon": {
       "name": "UI_M_Pyro",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Pyro.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Pyro"
     },
     "position": {
       "x": 0.0,
@@ -2387,7 +2388,7 @@
     },
     "icon": {
       "name": "UI_M_RageCore",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_RageCore.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_RageCore"
     },
     "position": {
       "x": 0.0,
@@ -2412,7 +2413,7 @@
     },
     "icon": {
       "name": "UI_M_ReacCore",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_ReacCore.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_ReacCore"
     },
     "position": {
       "x": 0.0,
@@ -2437,7 +2438,7 @@
     },
     "icon": {
       "name": "UI_M_ReacDerm",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_ReacDerm.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_ReacDerm"
     },
     "position": {
       "x": 0.0,
@@ -2464,7 +2465,7 @@
     },
     "icon": {
       "name": "UI_M_Recovery",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Recovery.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Recovery"
     },
     "position": {
       "x": 0.0,
@@ -2495,7 +2496,7 @@
     },
     "icon": {
       "name": "UI_M_Redline",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Redline.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Redline"
     },
     "position": {
       "x": 0.0,
@@ -2521,7 +2522,7 @@
     },
     "icon": {
       "name": "UI_M_Renew",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Renew.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Renew"
     },
     "position": {
       "x": 0.0,
@@ -2549,7 +2550,7 @@
     },
     "icon": {
       "name": "UI_M_Resourceful",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Resourceful.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Resourceful"
     },
     "position": {
       "x": 0.0,
@@ -2574,7 +2575,7 @@
     },
     "icon": {
       "name": "UI_M_Reversal",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Reversal.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Reversal"
     },
     "position": {
       "x": 0.0,
@@ -2599,7 +2600,7 @@
     },
     "icon": {
       "name": "UI_M_Placeholder",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder"
     },
     "position": {
       "x": 0.0,
@@ -2626,7 +2627,7 @@
     },
     "icon": {
       "name": "UI_M_ShellShock",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_ShellShock.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_ShellShock"
     },
     "position": {
       "x": 0.0,
@@ -2639,11 +2640,11 @@
     "type": "perk",
     "id": 35,
     "tooltip": [
-      "> Shift: Attempt to relocate horizontally up to <C>3 m</> in movement direction, can bypass obstructions, replaces quick melee, triggers <G>Stabilise</> cooldown",
+      "> Shift maneuver: Attempt to relocate horizontally up to <C>3 m</> in movement direction, can bypass obstructions, replaces quick melee, triggers <G>Stabilise</> cooldown",
       "> <C>50</> vital damage and knockback to enemies within <C>1 m</> of relocation",
       "> Removes tagged on relocation",
-      "<B>> Requires aerial maneuver charge while in air</>",
       "<B>></> <C>25%</> <B>reduced vitals and defense restored from all sources</>",
+      "<B>></> <C>25</> <B>reduced defense</>",
       "<B>> Can be Disabled</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
@@ -2655,7 +2656,7 @@
     },
     "icon": {
       "name": "UI_M_Shifter",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Shifter.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Shifter"
     },
     "position": {
       "x": 0.0,
@@ -2675,7 +2676,7 @@
       "> Gain <G>Overcharge</> and knockdown enemies while Surge active, can telefrag on activation or detaching from climb, relocation, triggers <G>Stabilise</> cooldown",
       "<B>></> <C>100%</> <B>reduced vitals and defense restored from all sources while Surge active</>",
       "<B>></> <C>100%</> <B>reduced effectiveness of damage reductions while Surge active</>",
-      "<B>></> <C>10 /s</> <B>defense damage while Surge active</>",
+      "<B>></> <C>5 /s</> <B>defense damage while Surge active</>",
       "<G>*Overcharge:</> Disable immunity, <C>15%</> increased ground, climb speed and dexterity, Disable enemies and enemy devices within <C>3 m</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
@@ -2687,7 +2688,7 @@
     },
     "icon": {
       "name": "UI_M_Slipstream",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Slipstream.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Slipstream"
     },
     "position": {
       "x": 0.0,
@@ -2714,7 +2715,7 @@
     },
     "icon": {
       "name": "UI_M_Specialist",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Specialist.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Specialist"
     },
     "position": {
       "x": 0.0,
@@ -2743,7 +2744,7 @@
     },
     "icon": {
       "name": "UI_M_Studied",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Studied.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Studied"
     },
     "position": {
       "x": 0.0,
@@ -2772,7 +2773,7 @@
     },
     "icon": {
       "name": "UI_M_Subversion",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Subversion.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Subversion"
     },
     "position": {
       "x": 0.0,
@@ -2799,7 +2800,7 @@
     },
     "icon": {
       "name": "UI_M_Placeholder",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Placeholder"
     },
     "position": {
       "x": 0.0,
@@ -2827,7 +2828,7 @@
     },
     "icon": {
       "name": "UI_M_Surplus",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Surplus.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Surplus"
     },
     "position": {
       "x": 0.0,
@@ -2853,7 +2854,7 @@
     },
     "icon": {
       "name": "UI_M_Tech",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Tech.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Tech"
     },
     "position": {
       "x": 0.0,
@@ -2871,7 +2872,6 @@
       "> Knockback immunity while active",
       "<B>> Deactivates on body impacts and collision with ground</>",
       "<B>></> <C>25%</> <B>reduced defense regeneration</>",
-      "<B>></> <C>25</> <B>reduced defense</>",
       "<B>> Can be Disabled</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
@@ -2883,7 +2883,7 @@
     },
     "icon": {
       "name": "UI_M_TempSus",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_TempSus.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_TempSus"
     },
     "position": {
       "x": 0.0,
@@ -2911,7 +2911,7 @@
     },
     "icon": {
       "name": "UI_M_Tether",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Tether.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Tether"
     },
     "position": {
       "x": 0.0,
@@ -2940,7 +2940,7 @@
     },
     "icon": {
       "name": "UI_M_ThreatDet",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_ThreatDet.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_ThreatDet"
     },
     "position": {
       "x": 0.0,
@@ -2956,7 +2956,7 @@
       "> Relocate to enemy location on visible or detected kill from direct damage, removes tagged, <C>5 s</> cooldown, triggers <G>Stabilise</> cooldown",
       "> Disguise as enemy on kill relocation or on Nano-wiring an enemy head for <C>2 s</>, appearing as an ally on enemy HUD and radar",
       "<B>></> <C>50%</> <B>reduced vitals and defense restored from all sources while disguised</>",
-      "<B>> Disguise removed on visible facing enemy within</> <C>5 m</><B>, dealing direct damage to visible enemy or receiving direct damage from enemy</>",
+      "<B>> Disguise removed on visible facing enemy within</> <C>10 m</><B>, dealing direct damage to visible enemy or receiving direct damage from enemy</>",
       "<B>> Can be Disabled</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
@@ -2968,7 +2968,7 @@
     },
     "icon": {
       "name": "UI_M_Transfer",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Transfer.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Transfer"
     },
     "position": {
       "x": 0.0,
@@ -2996,7 +2996,7 @@
     },
     "icon": {
       "name": "UI_M_Unstable",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Unstable.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Unstable"
     },
     "position": {
       "x": 0.0,
@@ -3023,7 +3023,7 @@
     },
     "icon": {
       "name": "UI_M_HeavWeap",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_HeavWeap"
     },
     "position": {
       "x": 0.0,
@@ -3049,7 +3049,7 @@
     },
     "icon": {
       "name": "UI_M_Vendetta",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Vendetta.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Vendetta"
     },
     "position": {
       "x": 0.0,
@@ -3079,7 +3079,7 @@
     },
     "icon": {
       "name": "UI_M_Versatile",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Versatile.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Versatile"
     },
     "position": {
       "x": 0.0,
@@ -3106,7 +3106,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3134,7 +3134,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3158,7 +3158,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3183,7 +3183,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3209,7 +3209,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3234,7 +3234,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3260,7 +3260,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3285,7 +3285,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3306,7 +3306,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3331,7 +3331,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3352,7 +3352,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3381,7 +3381,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3406,7 +3406,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3431,7 +3431,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3457,7 +3457,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3482,7 +3482,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3509,7 +3509,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3536,7 +3536,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3560,7 +3560,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3586,7 +3586,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3613,7 +3613,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3642,7 +3642,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3667,7 +3667,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3693,7 +3693,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3717,7 +3717,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3742,7 +3742,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3769,7 +3769,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3796,7 +3796,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3823,7 +3823,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3848,7 +3848,7 @@
     },
     "icon": {
       "name": "UI_M_Device",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Device.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Device"
     },
     "position": {
       "x": 0.0,
@@ -3873,7 +3873,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -3901,7 +3901,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -3927,7 +3927,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -3953,7 +3953,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -3980,7 +3980,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4005,7 +4005,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4030,7 +4030,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4057,7 +4057,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4082,7 +4082,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4110,7 +4110,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4143,7 +4143,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4172,7 +4172,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4200,7 +4200,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4230,7 +4230,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4257,7 +4257,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4287,7 +4287,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4316,7 +4316,7 @@
     },
     "icon": {
       "name": "UI_M_Ammo",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Ammo.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Ammo"
     },
     "position": {
       "x": 0.0,
@@ -4342,7 +4342,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4367,7 +4367,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4392,7 +4392,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4417,7 +4417,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4443,7 +4443,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4467,7 +4467,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4492,7 +4492,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4518,7 +4518,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4542,7 +4542,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4568,7 +4568,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4592,7 +4592,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4617,7 +4617,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4640,7 +4640,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4666,7 +4666,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4689,7 +4689,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4712,7 +4712,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4737,7 +4737,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4762,7 +4762,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4788,7 +4788,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4815,7 +4815,7 @@
     },
     "icon": {
       "name": "UI_M_Optic",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Optic.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Optic"
     },
     "position": {
       "x": 0.0,
@@ -4839,7 +4839,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4865,7 +4865,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4892,7 +4892,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4919,7 +4919,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4944,7 +4944,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4959,7 +4959,8 @@
     "tooltip": [
       "> <C>15%</> reduced aim time",
       "> <C>50%</> reduced weapon speed penalty",
-      "<B>></> <C>25%</> <B>increased recoil and spread gain</>"
+      "<B>></> <C>15%</> <B>increased recoil and spread gain</>",
+      "<B>></> <C>15%</> <B>reduced far damage</>"
     ],
     "prerequisite": null,
     "foundations": {
@@ -4969,7 +4970,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -4992,7 +4993,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5019,7 +5020,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5046,7 +5047,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5071,7 +5072,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5097,7 +5098,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5123,7 +5124,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5149,7 +5150,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5175,7 +5176,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5202,7 +5203,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5227,7 +5228,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5254,7 +5255,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5279,7 +5280,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5307,7 +5308,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5334,7 +5335,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5360,7 +5361,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5386,7 +5387,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,
@@ -5414,7 +5415,7 @@
     },
     "icon": {
       "name": "UI_M_Mod",
-      "path": "OutOfAction/Content/OutOfAction/UI/Textures/Matrix/UI_M_Mod.0"
+      "path": "/Game/OutOfAction/UI/Textures/Matrix/UI_M_Mod"
     },
     "position": {
       "x": 0.0,

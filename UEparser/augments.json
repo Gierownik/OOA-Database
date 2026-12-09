@@ -249,9 +249,10 @@
   {
     "name": "Chain Reaction",
     "tooltip": [
-      "> Disable all visible enemies within <C>25 m</> on receiving Disable for <C>50%</> of the duration",
-      "> Disable all visible enemies within <C>25 m</> of enemy on applying Disable for <C>50%</> of the duration",
+      "> Disable closest visible enemy within <C>25 m</> on receiving Disable",
+      "> Disable closest visible enemy within <C>25 m</> of enemy on applying Disable",
       "> Deal <C>10</> shock damage to enemies on applied Disable end or removal",
+      "> Overcharge allies within <C>10 m</> for <C>2 s</> while Overcharged",
       "<B>></> <C>25%</> <B>increased direct damage received while Disabled or Overcharged</>"
     ],
     "foundations": {
@@ -338,7 +339,7 @@
       "> Enemies interacting with objectives within <C>30 m</> are detected",
       "> Enemies that tag you are tagged",
       "> Unobstructed enemies within <C>25 m</> of your decapitated head are detected to allies",
-      "> Visible disguised enemies within <C>15 m</> are revealed",
+      "> Visible disguised enemies within <C>25 m</> are revealed",
       "<B>> </><C>1</> <B> reduced max Shell detections</>",
       "<B>> Can be Disabled</>"
     ],
@@ -565,7 +566,7 @@
   {
     "name": "Head Master",
     "tooltip": [
-      "> Can field deploy at decapitated head location without ally connection",
+      "> Can field deploy at decapitated head location without ally authorisation",
       "> <C>50%</> increased Core gained from head harvesting",
       "> <C>100%</> reduced movement speed penalties while head attached to Nano-wire",
       "> <C>65%</> reduced spread, spread gain and recoil while head attached to Nano-wire",
@@ -1049,11 +1050,11 @@
   {
     "name": "Shifter",
     "tooltip": [
-      "> Shift: Attempt to relocate horizontally up to <C>3 m</> in movement direction, can bypass obstructions, replaces quick melee, triggers <G>Stabilise</> cooldown",
+      "> Shift maneuver: Attempt to relocate horizontally up to <C>3 m</> in movement direction, can bypass obstructions, replaces quick melee, triggers <G>Stabilise</> cooldown",
       "> <C>50</> vital damage and knockback to enemies within <C>1 m</> of relocation",
       "> Removes tagged on relocation",
-      "<B>> Requires aerial maneuver charge while in air</>",
       "<B>></> <C>25%</> <B>reduced vitals and defense restored from all sources</>",
+      "<B>></> <C>25</> <B>reduced defense</>",
       "<B>> Can be Disabled</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
@@ -1073,7 +1074,7 @@
       "> Gain <G>Overcharge</> and knockdown enemies while Surge active, can telefrag on activation or detaching from climb, relocation, triggers <G>Stabilise</> cooldown",
       "<B>></> <C>100%</> <B>reduced vitals and defense restored from all sources while Surge active</>",
       "<B>></> <C>100%</> <B>reduced effectiveness of damage reductions while Surge active</>",
-      "<B>></> <C>10 /s</> <B>defense damage while Surge active</>",
+      "<B>></> <C>5 /s</> <B>defense damage while Surge active</>",
       "<G>*Overcharge:</> Disable immunity, <C>15%</> increased ground, climb speed and dexterity, Disable enemies and enemy devices within <C>3 m</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
@@ -1185,7 +1186,6 @@
       "> Knockback immunity while active",
       "<B>> Deactivates on body impacts and collision with ground</>",
       "<B>></> <C>25%</> <B>reduced defense regeneration</>",
-      "<B>></> <C>25</> <B>reduced defense</>",
       "<B>> Can be Disabled</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
@@ -1234,7 +1234,7 @@
       "> Relocate to enemy location on visible or detected kill from direct damage, removes tagged, <C>5 s</> cooldown, triggers <G>Stabilise</> cooldown",
       "> Disguise as enemy on kill relocation or on Nano-wiring an enemy head for <C>2 s</>, appearing as an ally on enemy HUD and radar",
       "<B>></> <C>50%</> <B>reduced vitals and defense restored from all sources while disguised</>",
-      "<B>> Disguise removed on visible facing enemy within</> <C>5 m</><B>, dealing direct damage to visible enemy or receiving direct damage from enemy</>",
+      "<B>> Disguise removed on visible facing enemy within</> <C>10 m</><B>, dealing direct damage to visible enemy or receiving direct damage from enemy</>",
       "<B>> Can be Disabled</>",
       "<G>*Stabilise:</> <C>2 s</> <B>Disable+ and</> <C>25</> <B>vital damage received on relocation while on cooldown</>"
     ],
