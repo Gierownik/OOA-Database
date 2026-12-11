@@ -361,7 +361,7 @@
       "firemode": "Chambered",
       "firerate": "250.0",
       "damage_near": 35.0,
-      "damage_far": 15.0,
+      "damage_far": 10.0,
       "range": "5.0 - 50.0",
       "head_mult": "1.25",
       "limb_mult": "0.75",

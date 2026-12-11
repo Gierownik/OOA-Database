@@ -566,7 +566,7 @@
   {
     "name": "Head Master",
     "tooltip": [
-      "> Can field deploy at decapitated head location without ally authorisation",
+      "> Can field deploy at decapitated head location without ally deploy link",
       "> <C>50%</> increased Core gained from head harvesting",
       "> <C>100%</> reduced movement speed penalties while head attached to Nano-wire",
       "> <C>65%</> reduced spread, spread gain and recoil while head attached to Nano-wire",
@@ -583,7 +583,7 @@
     "tooltip": [
       "> <C>50%</> increased explosive Bleed damage",
       "> All equipped or picked up weapons gain the Contact Charge mod with no slot cost",
-      "> Heads thrown with Nano-wire detonate, dealing <C>75-25</> explosive damage within <C>2-4 m</>",
+      "> Enemy heads thrown with Nano-wire detonate, dealing <C>75-25</> explosive damage within <C>2-4 m</>",
       "<B>></> <C>0.5 m/s</> <B>reduced ground speed</>"
     ],
     "foundations": {

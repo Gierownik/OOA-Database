@@ -1406,10 +1406,11 @@
     "type": "Mod",
     "tooltip": [
       "> <C>0-85%</> reduced pellet spread, scaling with spin up time",
-      "> <C>0-100%</> increased far damage and velocity, scaling with spin up time",
+      "> <C>0-200%</> increased far damage, scaling with spin up time",
+      "> <C>0-100%</> increased velocity and penetration, scaling with spin up time",
       "<B>></> <C>0-0.5s</> <B>spin up time</>",
       "<B>></> <C>25-0%</> <B>reduced near damage, scaling with spin up time</>",
-      "<B>></> <C>100%</> <B>increased hipfire and alternate aim spread</>"
+      "<B>></> <C>500%</> <B>increased hipfire and alternate aim spread</>"
     ],
     "technician": "false",
     "compatibility": [
@@ -1562,9 +1563,9 @@
     "type": "Mod",
     "tooltip": [
       "> Converts to slugs",
-      "> <C>0.25x</> additional headshot damage multiplier",
+      "> <C>0.35x</> additional headshot damage multiplier",
       "> <C>25%</> increased velocity and penetration",
-      "<B>></> <C>25-35%</> <B>reduced damage</>",
+      "<B>></> <C>25-35%</> <B>reduced near damage</>",
       "<B>></> <C>50%</> <B>increased hipfire and alternate aim spread</>",
       "<B>></> <C>50%</> <B>increased spread gain</>"
     ],
