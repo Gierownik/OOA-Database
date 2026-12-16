@@ -262,8 +262,8 @@
           "Value": {
             "Namespace": "",
             "Key": "258ED4C64F55422B200A47AFD7E176C6",
-            "SourceString": "Light Trigger",
-            "LocalizedString": "Light Trigger"
+            "SourceString": "Big Iron",
+            "LocalizedString": "Big Iron"
           }
         },
         {
@@ -562,6 +562,15 @@
             "SourceString": "Burst Override",
             "LocalizedString": "Burst Override"
           }
+        },
+        {
+          "Key": "NewEnumerator109",
+          "Value": {
+            "Namespace": "",
+            "Key": "214A3420487046C5E07A75B624511B10",
+            "SourceString": "Snub Nose",
+            "LocalizedString": "Snub Nose"
+          }
         }
       ]
     },
@@ -628,7 +637,8 @@
       "ENUM_AttachmentID::NewEnumerator106": 59,
       "ENUM_AttachmentID::NewEnumerator107": 60,
       "ENUM_AttachmentID::NewEnumerator108": 61,
-      "ENUM_AttachmentID::ENUM_MAX": 62
+      "ENUM_AttachmentID::NewEnumerator109": 62,
+      "ENUM_AttachmentID::ENUM_MAX": 63
     },
     "CppForm": "Namespaced"
   }

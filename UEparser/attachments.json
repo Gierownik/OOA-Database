@@ -866,7 +866,8 @@
     "compatibility": [
       "Vigil",
       "Sentinel",
-      "Nexus"
+      "Nexus",
+      "Deckard"
     ],
     "excludes": [],
     "speed_penalty": 0.1,
@@ -1054,11 +1055,12 @@
     }
   },
   {
-    "name": "Light Trigger",
+    "name": "Big Iron",
     "type": "Mod",
     "tooltip": [
-      "> <C>25%</> increased RPM",
-      "<B>></> <C>50%</> <B>increased recoil and spread gain</>"
+      "> <C>20%</> increased damage",
+      "> <C>0.2s</> spin up delay",
+      "<B>></> <C>50%</> <B>increased recoil</>"
     ],
     "technician": "false",
     "compatibility": [
@@ -1066,9 +1068,9 @@
     ],
     "excludes": [
       "Wildfire Trigger",
-      "Burst Trigger"
+      "Snub Nose"
     ],
-    "speed_penalty": 0.05,
+    "speed_penalty": 0.1,
     "foundations": {
       "type": "hardware",
       "tier": 40,
@@ -1202,14 +1204,14 @@
       "> <C>200%</> increased RPM",
       "<B>></> <C>0.5 s</> <B>spin up delay</>",
       "<B>></> <C>20%</> <B>reduced damage</>",
-      "<B>></> <C>100%</> <B>increased spread gain</>"
+      "<B>></> <C>50%</> <B>increased spread gain</>"
     ],
     "technician": "false",
     "compatibility": [
       "Deckard"
     ],
     "excludes": [
-      "Light Trigger"
+      "Big Iron"
     ],
     "speed_penalty": 0.05,
     "foundations": {
@@ -1410,7 +1412,7 @@
       "> <C>0-100%</> increased velocity and penetration, scaling with spin up time",
       "<B>></> <C>0-0.5s</> <B>spin up time</>",
       "<B>></> <C>25-0%</> <B>reduced near damage, scaling with spin up time</>",
-      "<B>></> <C>500%</> <B>increased hipfire and alternate aim spread</>"
+      "<B>></> <C>50%</> <B>increased hipfire and alternate aim spread</>"
     ],
     "technician": "false",
     "compatibility": [
@@ -1541,7 +1543,7 @@
     "tooltip": [
       "> Converts to automatic, <C>1200</> RPM",
       "<B>> Disables consecutive hit damage multiplier</>",
-      "<B>></> <C>0-50%</> <B>reduced RPM while firing for</><C>0-0.5s</>",
+      "<B>></> <C>0-25%</> <B>reduced RPM while firing for</><C>0-0.5s</>",
       "<B>></> <C>50%</> <B>increased recoil and spread gain</>"
     ],
     "technician": "false",
@@ -1565,7 +1567,7 @@
       "> Converts to slugs",
       "> <C>0.35x</> additional headshot damage multiplier",
       "> <C>25%</> increased velocity and penetration",
-      "<B>></> <C>25-35%</> <B>reduced near damage</>",
+      "<B>></> <C>35%</> <B>reduced near damage</>",
       "<B>></> <C>50%</> <B>increased hipfire and alternate aim spread</>",
       "<B>></> <C>50%</> <B>increased spread gain</>"
     ],
@@ -1585,6 +1587,29 @@
       "type": "hardware",
       "tier": 50,
       "value": 3
+    }
+  },
+  {
+    "name": "Snub Nose",
+    "type": "Mod",
+    "tooltip": [
+      "> <C>50%</> increased RPM",
+      "<B>></> <C>15%</> <B>reduced damage and velocity</>",
+      "<B>></> <C>0.1x</> <B>reduced headshot multiplier</>",
+      "<B>></> <C>25%</> <B>increased spread</>"
+    ],
+    "technician": "false",
+    "compatibility": [
+      "Deckard"
+    ],
+    "excludes": [
+      "Big Iron"
+    ],
+    "speed_penalty": 0.0,
+    "foundations": {
+      "type": "hardware",
+      "tier": 35,
+      "value": 2
     }
   }
 ]

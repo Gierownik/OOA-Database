@@ -202,7 +202,7 @@
         "Suppressor": 3,
         "Laser Sight": 2,
         "Dual Wield": 1,
-        "Light Trigger": 27,
+        "Big Iron": 27,
         "Vortex Receiver": 28,
         "Rifled Barrel": 29,
         "CTEC-Light": 30,
@@ -225,6 +225,7 @@
         "Arc Salvo": 58,
         "Scout Receiver": 59,
         "Double Whammy": 60,
-        "Burst Override": 61
+        "Burst Override": 61,
+        "Snub Nose": 62
     }
 }

@@ -232,6 +232,20 @@
     }
   },
   {
+    "name": "Boost Plating",
+    "tooltip": [
+      "> Deflects explosive damage from below while airborne",
+      "> Increased knockback from deflected explosive damage",
+      "<B>></> <C>100%</> <B>reduced knockback resistance</>",
+      "<B>></> <C>25%</> <B>increased explosive damage received</>"
+    ],
+    "foundations": {
+      "type": "body",
+      "tier": 25,
+      "value": 2
+    }
+  },
+  {
     "name": "Caustic",
     "tooltip": [
       "> Body impacts, melee and stealth weapons apply Corrode for <C>2 s</>",
@@ -567,7 +581,7 @@
     "name": "Head Master",
     "tooltip": [
       "> Can field deploy at decapitated head location without ally deploy link",
-      "> <C>50%</> increased Core gained from head harvesting",
+      "> <C>50%</> increased Core regeneration from head harvesting",
       "> <C>100%</> reduced movement speed penalties while head attached to Nano-wire",
       "> <C>65%</> reduced spread, spread gain and recoil while head attached to Nano-wire",
       "<B>></> <C>50</> <B>Core charge drained on field deploy</>"
